@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Configuracion de red (semana 7). El Arduino UNO R4 WiFi solo habla HTTP en la red local,
+  por eso se permite trafico sin cifrar SOLO para el laboratorio, igual que en la guia de la Unidad 2.
+  En produccion se pone cleartextTrafficPermitted="false" y se accede por HTTPS a traves de un gateway.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
